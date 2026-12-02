@@ -1,17 +1,19 @@
+<!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,50:7B3FE4,100:00D4FF&height=230&section=header&text=Bryan%20Albuquerque&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Desenvolvedor%20.NET%20%E2%80%A2%20C%23%20%E2%80%A2%20ASP.NET%20Core%20%E2%80%A2%20SQL%20Server&descSize=18&descAlignY=58" width="100%" alt="Header"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=7B3FE4&center=true&vCenter=true&width=700&lines=%F0%9F%91%8B+Ol%C3%A1%2C+eu+sou+o+Bryan!;%F0%9F%92%BB+Desenvolvedor+de+software+em+forma%C3%A7%C3%A3o;%F0%9F%9A%80+Apaixonado+por+C%23+e+.NET;%F0%9F%A7%A0+Foco+em+arquitetura%2C+POO+e+boas+pr%C3%A1ticas;%E2%9C%A8+C%C3%B3digo+funcional+e+aprendizado+real" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=7B3FE4&center=true&vCenter=true&width=700&lines=%F0%9F%91%8B+Ol%C3%A1%2C+eu+sou+o+Bryan!;%F0%9F%92%BB+Desenvolvedor+de+software;%F0%9F%9A%80+Apaixonado+por+C%23+e+.NET;%F0%9F%A7%A0+Foco+em+arquitetura%2C+POO+e+boas+pr%C3%A1ticas;%E2%9C%A8+C%C3%B3digo+funcional+e+aprendizado+real" alt="Typing SVG" />
 </a>
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bryanalbuquerque)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bryanalburquerque2@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511974217641)
+[![Site](https://img.shields.io/badge/Site-7B3FE4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bryanalbuquerque.com.br)
 ![Profile Views](https://komarev.com/ghpvc/?username=BryanAlbuquerque&style=for-the-badge&color=7B3FE4&label=VISITAS)
-![Followers](https://img.shields.io/github/followers/BryanAlbuquerque?style=for-the-badge&logo=github&color=181717)
 
 </div>
 
@@ -25,13 +27,13 @@ public class Bryan : Desenvolvedor
     public string Foco        => "Aprendizado real e código funcional";
     public string[] Gosto     => ["Planejamento", "Arquitetura", "POO", "Boas práticas"];
     public string[] Stack     => ["C#", ".NET", "ASP.NET Core", "SQL Server", "WPF"];
-    public string Estudando   => "Evoluir projetos pessoais e acadêmicos 🚀";
+    public string Estudando   => "Evoluir meus projetos pessoais e profissionais 🚀";
 
     public void Resolver(Problema p) => Codar(p); // Código não é só escrever linhas
 }
 ```
 
-- 🖥️ Aplicações **Desktop** com **C#**, **Windows Forms**
+- 🖥️ Aplicações **Desktop** com **C#**, **Windows Forms** e **WPF**
 - 🌐 Desenvolvimento **Web** com **ASP.NET Core**, **Razor Pages**, **Web APIs**, **HTML & CSS**
 - 🗄️ Modelagem e consultas em **SQL Server** e **MySQL**
 - 🏗️ Projetos completos, do **planejamento** à **implementação**
@@ -89,53 +91,13 @@ public class Bryan : Desenvolvedor
 
 ---
 
-## 📌 Projetos em destaque
-
-<div align="center">
-
-<a href="https://github.com/BryanAlbuquerque/StudioLisete">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=BryanAlbuquerque&repo=StudioLisete&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="StudioLisete"/>
-</a>
-<a href="https://github.com/BryanAlbuquerque/WinTurner">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=BryanAlbuquerque&repo=WinTurner&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="WinTuner"/>
-</a>
-
-</div>
-
----
-
-## 🏆 Troféus
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=BryanAlbuquerque&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="Trophies"/>
-
-</div>
-
----
-
-## 🐍 Contribuições
-
-<div align="center">
-
-<!-- Animação "snake": veja as instruções ao final para ativar -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BryanAlbuquerque/BryanAlbuquerque/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BryanAlbuquerque/BryanAlbuquerque/output/github-snake.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/BryanAlbuquerque/BryanAlbuquerque/output/github-snake.svg" />
-</picture>
-
-</div>
-
----
-
 ## 📫 Contato
 
 <div align="center">
 
-| 💼 LinkedIn | 📧 E-mail |
-|:-----------:|:---------:|
-| [linkedin.com/in/bryanalbuquerque](https://www.linkedin.com/in/bryanalbuquerque) | [bryanalburquerque2@gmail.com](mailto:bryanalburquerque2@gmail.com) |
+| 📧 E-mail | 📱 WhatsApp | 🌐 Site | 💼 LinkedIn |
+|:---------:|:-----------:|:-------:|:-----------:|
+| [bryanalburquerque2@gmail.com](mailto:bryanalburquerque2@gmail.com) | [(11) 97421-7641](https://wa.me/5511974217641) | [bryanalbuquerque.com.br](https://bryanalbuquerque.com.br) | [/in/bryanalbuquerque](https://www.linkedin.com/in/bryanalbuquerque) |
 
 💬 *Sempre aberto para aprender e colaborar em projetos!*
 
@@ -146,37 +108,3 @@ public class Bryan : Desenvolvedor
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:7B3FE4,100:512BD4&height=140&section=footer" width="100%" alt="Footer"/>
-
-<!--
-1. No repositório BryanAlbuquerque/BryanAlbuquerque, crie o arquivo
-   .github/workflows/snake.yml com:
-
-name: Generate Snake
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches: [main]
-permissions:
-  contents: write
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: BryanAlbuquerque
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-2. Vá em Actions > Generate Snake > Run workflow.
-3. Depois de rodar uma vez, a imagem aparece sozinha no perfil.
--->
