@@ -76,16 +76,11 @@ public class Bryan : Desenvolvedor
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=BryanAlbuquerque&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true&include_all_commits=true" alt="Stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BryanAlbuquerque&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=6" alt="Top Langs"/>
+<img src="https://streak-stats.demolab.com?user=BryanAlbuquerque&theme=tokyonight&hide_border=true&background=0D1117&locale=pt_BR" alt="Streak"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=BryanAlbuquerque&theme=tokyonight&hide_border=true&background=0D1117" alt="Streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BryanAlbuquerque&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true&custom_title=Atividade%20de%20Contribui%C3%A7%C3%B5es" alt="Activity Graph" width="100%"/>
+<img src="https://ghchart.rshah.org/7B3FE4/BryanAlbuquerque" alt="Gráfico de contribuições" width="90%"/>
 
 </div>
 
@@ -95,15 +90,21 @@ public class Bryan : Desenvolvedor
 
 <div align="center">
 
-| 📧 E-mail | 📱 WhatsApp | 🌐 Site | 💼 LinkedIn |
-|:---------:|:-----------:|:-------:|:-----------:|
-| [bryanalburquerque2@gmail.com](mailto:bryanalburquerque2@gmail.com) | [(11) 97421-7641](https://wa.me/5511974217641) | [bryanalbuquerque.com.br](https://bryanalbuquerque.com.br) | [/in/bryanalbuquerque](https://www.linkedin.com/in/bryanalbuquerque) |
-
 💬 *Sempre aberto para aprender e colaborar em projetos!*
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&italic=true&size=18&duration=4000&pause=1500&color=00D4FF&center=true&vCenter=true&width=560&lines=%E2%80%9CC%C3%B3digo+n%C3%A3o+%C3%A9+s%C3%B3+escrever+linhas%2C;%C3%A9+resolver+problemas.%E2%80%9D" alt="Frase"/>
+<a href="mailto:bryanalburquerque2@gmail.com"><img src="https://img.shields.io/badge/E--mail-bryanalburquerque2%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
+<br/>
+<a href="https://wa.me/5511974217641"><img src="https://img.shields.io/badge/WhatsApp-(11)%2097421--7641-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+<br/>
+<a href="https://bryanalbuquerque.com.br"><img src="https://img.shields.io/badge/Site-bryanalbuquerque.com.br-7B3FE4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site"/></a>
+<br/>
+<a href="https://www.linkedin.com/in/bryanalbuquerque"><img src="https://img.shields.io/badge/LinkedIn-Bryan%20Albuquerque-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
+<br/><br/>
+
+> *“Código não é só escrever linhas, é resolver problemas.”*
 
 </div>
 
