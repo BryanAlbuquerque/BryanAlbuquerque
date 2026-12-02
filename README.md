@@ -1,4 +1,3 @@
-<!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,50:7B3FE4,100:00D4FF&height=230&section=header&text=Bryan%20Albuquerque&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Desenvolvedor%20.NET%20%E2%80%A2%20C%23%20%E2%80%A2%20ASP.NET%20Core%20%E2%80%A2%20SQL%20Server&descSize=18&descAlignY=58" width="100%" alt="Header"/>
@@ -32,7 +31,7 @@ public class Bryan : Desenvolvedor
 }
 ```
 
-- 🖥️ Aplicações **Desktop** com **C#**, **Windows Forms** e **WPF**
+- 🖥️ Aplicações **Desktop** com **C#**, **Windows Forms**
 - 🌐 Desenvolvimento **Web** com **ASP.NET Core**, **Razor Pages**, **Web APIs**, **HTML & CSS**
 - 🗄️ Modelagem e consultas em **SQL Server** e **MySQL**
 - 🏗️ Projetos completos, do **planejamento** à **implementação**
@@ -149,7 +148,6 @@ public class Bryan : Desenvolvedor
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:7B3FE4,100:512BD4&height=140&section=footer" width="100%" alt="Footer"/>
 
 <!--
-═══════════════ COMO ATIVAR A ANIMAÇÃO DA COBRINHA ═══════════════
 1. No repositório BryanAlbuquerque/BryanAlbuquerque, crie o arquivo
    .github/workflows/snake.yml com:
 
